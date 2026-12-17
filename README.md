@@ -103,6 +103,49 @@ A collaborative code editor backend with a CRDT (RGA) that I wrote from scratch,
 
 ---
 
+## Open-source contributions
+
+Small, tested bug fixes in Python data, ORM and LLM libraries, and current work in bioinformatics (scikit-bio, COBRApy, Cytoscape, MDAnalysis).
+
+### Merged
+**deepset-ai**
+- [haystack#13862](https://github.com/deepset-ai/haystack/pull/13862): keep trailing whitespace when splitting text into sentences
+- [haystack-core-integrations#4357](https://github.com/deepset-ai/haystack-core-integrations/pull/4357): keep the underlying error in `OllamaDocumentEmbedder.run`
+
+**litestar-org**
+- [advanced-alchemy#866](https://github.com/litestar-org/advanced-alchemy/pull/866): keep the total count when a page is past the last row
+- [advanced-alchemy#867](https://github.com/litestar-org/advanced-alchemy/pull/867): `MultipleResultsFoundError` from the in-memory `get_one_or_none`
+- [advanced-alchemy#880](https://github.com/litestar-org/advanced-alchemy/pull/880): `NotInCollectionFilter` excludes every value
+
+**Others**
+- [crewAI#9646](https://github.com/crewAIInc/crewAI/pull/9646): `HyperbrowserLoadTool` params optional in its schema
+- [any-llm#1722](https://github.com/mozilla-ai/any-llm/pull/1722): embedding accepts image, audio and video content parts
+- [tortoise-orm#2433](https://github.com/tortoise/tortoise-orm/pull/2433): depend on `tzdata` on Windows
+- [Inquirer.js#2486](https://github.com/SBoudrias/Inquirer.js/pull/2486): reject the prompt when a `useKeypress` handler throws
+- [cytoscape-web#1033](https://github.com/cytoscape/cytoscape-web/pull/1033): unit tests on Node 25+
+
+### In review
+**Bioinformatics**
+- [MDAnalysis#5614](https://github.com/MDAnalysis/mdanalysis/pull/5614): document that `MDAnalysis.fetch` needs an explicit import
+- [scikit-bio#2740](https://github.com/scikit-bio/scikit-bio/pull/2740): `gini_index` drops zeros like the other alpha diversity metrics
+- [cobrapy#1515](https://github.com/opencobra/cobrapy/pull/1515): keep every SBO term when writing SBML
+- [py4cytoscape#157](https://github.com/cytoscape/py4cytoscape/pull/157): commands whose value has a blank before `=`
+- [nrnb/GoogleSummerOfCode#262](https://github.com/nrnb/GoogleSummerOfCode/issues/262): SIRT1/PARP1 comparison of an automated and a human review, [repo](https://github.com/kushagra0526/lung-map-evidence-assistant)
+
+**Python libraries**
+- [kombu#2952](https://github.com/celery/kombu/pull/2952): `SimpleQueue.get_nowait` returns buffered messages
+- [procrastinate#1698](https://github.com/procrastinate-org/procrastinate/pull/1698): `False` and `0` from environment variables in the CLI
+- [piccolo#1458](https://github.com/piccolo-orm/piccolo/pull/1458), [#1459](https://github.com/piccolo-orm/piccolo/pull/1459): `get_or_create` with one non-equality clause; empty tuples in `is_in`
+- [opensearch-py#1123](https://github.com/opensearch-project/opensearch-py/pull/1123): bulk helpers with raw JSON string documents
+- [llama_index#24371](https://github.com/run-llama/llama_index/pull/24371), [#24377](https://github.com/run-llama/llama_index/pull/24377): rankllm-rerank defaults; MonsterAPI README examples
+- [clickhouse-java#3463](https://github.com/ClickHouse/clickhouse-java/pull/3463): measure only row writing in a benchmark
+
+### Tools
+- [lung-map-evidence-assistant](https://github.com/kushagra0526/lung-map-evidence-assistant): proof of concept that checks claims against PubMed and PMC text, for NSCLC disease-map curators
+- [WhyRed](https://github.com/kushagra0526/WhyRed): tells you whether a failed CI run is your change, a flaky test, or already broken on main
+
+---
+
 ## Tech Stack
 
 ### Languages
